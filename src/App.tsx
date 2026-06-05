@@ -25,7 +25,7 @@ import { calculateRiskScore } from './engine/riskModel'
 import { EXCHANGE_NAMES } from './engine/exchangeDirectory'
 import { ASSET_NAMES } from './engine/assetDirectory'
 
-const LIVE_API_URL = 'http://127.0.0.1:8787'
+const LIVE_API_URL = import.meta.env.PROD ? '' : 'http://127.0.0.1:8787'
 
 interface TradeState {
   buyExchange: string

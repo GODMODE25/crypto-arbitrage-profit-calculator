@@ -15,14 +15,14 @@ A full-stack, real-time cryptocurrency arbitrage calculator designed to analyze 
 
 The project consists of two parts:
 1. **Frontend (Vite + React + TypeScript):** The sleek, dark-themed UI that manages the state of the trade, fees, and bridging.
-2. **Backend (Node.js + Express):** A lightweight proxy server (`live-data-server.mjs`) that utilizes the `ccxt` library to fetch live market data and bypass CORS restrictions.
+2. **Backend (Node.js + Express):** A lightweight proxy server (`api/index.js`) that utilizes the `ccxt` library to fetch live market data and bypass CORS restrictions. It is fully compatible with Vercel Serverless Functions.
 
 ## Quick Start
 
 ### 1. Start the Backend Server
 The backend server is required to fetch live prices from the exchanges.
 \`\`\`bash
-node server/live-data-server.mjs
+npm run api
 \`\`\`
 *The server will start on http://127.0.0.1:8787*
 

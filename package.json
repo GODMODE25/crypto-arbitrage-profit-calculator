@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "api": "node server/live-data-server.mjs",
+    "api": "node api/index.js",
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
